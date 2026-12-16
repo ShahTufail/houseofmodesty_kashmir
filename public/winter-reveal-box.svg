@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#eae4d8"/>
+      <stop offset=".58" stop-color="#d9d0c0"/>
+      <stop offset="1" stop-color="#c5b9a5"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#a88a50"/>
+      <stop offset="1" stop-color="#80612e"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#e8dcc5"/>
+      <stop offset="1" stop-color="#cbbb9d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#fffaf0" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#fffaf0" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-.3" y="-.4" width="1.6" height="1.9">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <rect width="900" height="1200" fill="url(#wall)"/>
+  <ellipse cx="437" cy="440" rx="430" ry="540" fill="url(#glow)"/>
+  <path d="M0 989c253-68 546-60 900 0v211H0z" fill="#9d927d" opacity=".16"/>
+  <ellipse cx="451" cy="909" rx="277" ry="62" fill="#474337" opacity=".24" filter="url(#shadow)"/>
+  <path d="m222 583 226-118 230 118-226 127z" fill="#f3ead9"/>
+  <path d="m222 583 230 127v251L222 817z" fill="url(#box)"/>
+  <path d="m452 710 226-127v234L452 961z" fill="#c6b595"/>
+  <path d="m200 558 248-130 253 130-247 139z" fill="url(#lid)" stroke="#4d5847" stroke-width="4"/>
+  <path d="m200 558 253 139v47L200 604z" fill="#96763b"/>
+  <path d="m453 697 248-139v47L453 744z" fill="#705427"/>
+  <path d="m432 438 37-19 39 20-39 21z" fill="#d2bd94"/>
+  <path d="m469 460-1 135" fill="none" stroke="#d2bd94" stroke-width="13"/>
+  <path d="m453 696 1 257" fill="none" stroke="#ae9972" stroke-width="12"/>
+  <path d="m206 580 245 137 244-137" fill="none" stroke="#f1e4cc" stroke-width="2" opacity=".5"/>
+  <path d="M417 423c-53-57-106-21-83 8 15 19 43 7 61-4M490 423c53-57 106-21 83 8-15 19-43 7-61-4" fill="none" stroke="#d2bd94" stroke-width="12" stroke-linecap="round"/>
+  <path d="M282 1018h336" stroke="#fbf8ef" stroke-opacity=".5" stroke-width="1"/>
+  <text x="54" y="68" fill="#62614f" font-family="Arial,sans-serif" font-size="12" letter-spacing="3">HOUSE OF MODESTY</text>
+  <text x="450" y="1070" fill="#f9f4e9" font-family="Georgia,serif" font-size="26" font-style="italic" text-anchor="middle">A little mystery, wrapped with care.</text>
+  <text x="450" y="1105" fill="#f9f4e9" font-family="Arial,sans-serif" font-size="10" letter-spacing="4" text-anchor="middle">20 DECEMBER · 12 PM IST</text>
+</svg>
