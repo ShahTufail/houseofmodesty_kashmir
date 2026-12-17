@@ -20,7 +20,7 @@ function ContactPage() {
       <section className="contact-grid">
         <div className="contact-note">
           <span className="contact-number">01 — LET’S TALK</span>
-          <h2>There’s always<br />room for a Sala'm.</h2>
+          <h2>There’s always<br />room for a Sala'm & a Follow.</h2>
           <p>Find us on Instagram for updates, first looks and a little more from the house.</p>
           <a className="button button-dark" href={BRAND.instagramUrl} target="_blank" rel="noreferrer">
             @{BRAND.instagram} <span aria-hidden="true">↗</span>

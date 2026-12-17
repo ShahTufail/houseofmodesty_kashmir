@@ -19,8 +19,8 @@ function HomePage() {
   return (
     <main>
       <section className="hero-section hero-image">
-        <div className="hero-bg-image" />
-        <div className="hero-bg-overlay" />
+        {/* <div className="hero-bg-image" /> */}
+        {/* <div className="hero-bg-overlay" /> */}
         <div className="hero-copy hero-copy-card">
           <div className="eyebrow hero-reveal-1"><span className="eyebrow-line" /> MODESTY NEVER GOES OUT OF STYLE</div>
           <h1 className="hero-reveal-2">

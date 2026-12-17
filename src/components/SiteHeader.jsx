@@ -9,6 +9,7 @@ function SiteHeader() {
         <NavLink to="/" end>Home</NavLink>
         <Link to="/" state={{ scrollToCollection: true }}>Winter edit</Link>
         <NavLink to="/contact">Contact</NavLink>
+        <NavLink to="/catalog">Catalog</NavLink>
       </nav>
       <Link className="header-note" to="/contact">
         <span className="status-dot" /> 20 DEC · 12 PM IST

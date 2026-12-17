@@ -1,0 +1,1 @@
+@media (max-width: 640px) { .hourglass-container { width: 60px; height: 60px; } }
