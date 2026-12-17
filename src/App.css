@@ -619,8 +619,8 @@
 }
 
 .qr-frame {
-  width: 156px;
-  height: 156px;
+  width: 186px;
+  height: 186px;
   margin: 24px 0 16px;
   padding: 11px;
   position: relative;
@@ -885,6 +885,39 @@
   .reveal-card {
     height: min(150vw, 560px);
     max-height: none;
+  }
+
+  .image-caption {
+    left: 14px;
+    right: 14px;
+    top: 16px;
+    font-size: 9px;
+    letter-spacing: 0.14em;
+  }
+
+  .reveal-message {
+    white-space: normal;
+    text-align: center;
+    padding: 10px 14px;
+    font-size: 9px;
+    left: 10%;
+    right: 10%;
+  }
+
+  .reveal-icon {
+    width: 20px;
+    height: 20px;
+    font-size: 14px;
+  }
+
+  .image-stamp {
+    right: 16px;
+    bottom: 16px;
+    font: italic 28px/0.85 var(--serif);
+  }
+
+  .image-stamp span {
+    font-size: 5px;
   }
 
   .hero-side-note {

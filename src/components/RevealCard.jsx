@@ -14,7 +14,7 @@ function RevealCard({ isLaunched }) {
             <span>THE WINTER ABAYA EDIT</span>
             <span>NOW UNVEILED</span>
           </div>
-          <span className="image-stamp" aria-hidden="true">H/M<br /><span>WINTER 2026</span></span>
+          <span className="image-stamp" aria-hidden="true">HoM<br /><span>WINTER 2026</span></span>
         </>
       ) : (
         <>
@@ -34,7 +34,7 @@ function RevealCard({ isLaunched }) {
             <span className="reveal-icon" aria-hidden="true">✳</span>
             <span>Some things are worth waiting for.</span>
           </div>
-          <span className="image-stamp" aria-hidden="true">H/M<br /><span>WINTER 2026</span></span>
+          <span className="image-stamp" aria-hidden="true">HoM<br /><span>WINTER 2026</span></span>
         </>
       )}
     </div>

@@ -2,7 +2,7 @@ const path = require('path')
 const HtmlWebpackPlugin = require('html-webpack-plugin')
 const CopyWebpackPlugin = require('copy-webpack-plugin')
 
-module.exports = {
+module.exports = (_env, argv = {}) => ({
   entry: './src/main.jsx',
   output: {
     path: path.resolve(__dirname, 'dist'),
@@ -18,7 +18,10 @@ module.exports = {
       {
         test: /\.jsx?$/,
         exclude: /node_modules/,
-        use: 'babel-loader',
+        use: {
+          loader: 'babel-loader',
+          options: { envName: argv.mode || 'production' },
+        },
       },
       {
         test: /\.css$/,
@@ -49,5 +52,4 @@ module.exports = {
     open: true,
     historyApiFallback: true,
   },
-  mode: 'development',
-}
+})

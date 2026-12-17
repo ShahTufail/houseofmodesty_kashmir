@@ -25,7 +25,7 @@ function ContactPage() {
           <a className="button button-dark" href={BRAND.instagramUrl} target="_blank" rel="noreferrer">
             @{BRAND.instagram} <span aria-hidden="true">↗</span>
           </a>
-          <span className="contact-signoff">With love, H/M</span>
+          <span className="contact-signoff">With love, House of Modesty</span>
         </div>
         <div className="qr-panel">
           <div className="qr-heading"><span>SCAN FOR MORE INFO</span><span aria-hidden="true">✳</span></div>
