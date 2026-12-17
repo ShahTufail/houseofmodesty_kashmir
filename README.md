@@ -1,6 +1,6 @@
 # House of Modesty
 
-A React + Vite unveiling page for House of Modesty's winter collection.
+A React unveiling page for House of Modesty's winter collection, bundled with Webpack.
 
 ## Run locally
 
@@ -14,6 +14,17 @@ Useful scripts:
 - `npm run build` creates the production site in `dist/`.
 - `npm run preview` serves the production build locally.
 - `npm run lint` checks the source with Oxlint.
+
+## Deploy to Cloudflare Workers
+
+The repository includes `wrangler.jsonc` to deploy the static site in `dist` and avoid framework auto-detection. Connect this repository to a Cloudflare Worker using Git integration, then configure:
+
+- **Production branch:** `main`
+- **Build command:** `npm run build`
+- **Deploy command:** `npm run deploy`
+- **Root directory:** repository root
+
+Cloudflare will build and deploy each push to `main`. Add `houseofmodesty.in` and `www.houseofmodesty.in` under the Worker’s **Settings → Domains & Routes** after the first successful deployment.
 
 ## Deploy to GitHub Pages
 
