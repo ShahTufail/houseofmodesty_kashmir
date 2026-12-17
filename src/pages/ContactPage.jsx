@@ -59,7 +59,7 @@ function ContactPage() {
         </div>
         <div className="contact-details">
           <p><strong>Address:</strong> {BRAND.address}</p>
-          <p><strong>Phone:</strong> {BRAND.phone}</p>
+          <p><strong>Phone:</strong> {BRAND.phone} / +91 9018293948</p>
           <p><strong>Email:</strong> {BRAND.email}</p>
         </div>
       </section>

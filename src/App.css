@@ -814,7 +814,7 @@
 
   .brand-logo {
     width: 88px;
-    height: auto;
+    /* height: auto; */
     margin-right: auto;
   }
 
