@@ -9,6 +9,10 @@
   align-items: center;
   justify-content: space-between;
   border-bottom: 1px solid var(--line);
+  background: var(--glass-bg);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--glass-border);
 }
 
 .brand {
@@ -22,8 +26,9 @@
 .brand-logo {
   display: block;
   width: 116px;
-  height: 94px;
-  object-fit: contain;
+  height: 72px;
+  object-fit: cover;
+  object-position: center;
 }
 
 .main-nav {
@@ -38,8 +43,28 @@
   text-decoration: none;
   color: var(--ink-soft);
   font-size: 11px;
+  font-weight: 600;
   letter-spacing: 0.045em;
-  transition: color 180ms ease;
+  transition: color 220ms ease;
+  position: relative;
+}
+
+.main-nav a::after,
+.header-note::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background: var(--gold);
+  transition: width 280ms cubic-bezier(0.22, 0.7, 0.22, 1);
+}
+
+.main-nav a:hover::after,
+.main-nav a.active::after,
+.header-note:hover::after {
+  width: 100%;
 }
 
 .main-nav a:hover,
@@ -133,20 +158,58 @@
   text-decoration: none;
   font-size: 10px;
   letter-spacing: 0.035em;
-  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+  transition: all 220ms ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.button::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255, 255, 255, 0.15);
+  opacity: 0;
+  transition: opacity 220ms ease;
 }
 
 .button:hover {
   transform: translateY(-2px);
 }
 
+.button:hover::before {
+  opacity: 1;
+}
+
 .button-dark {
   color: #fffdf8;
-  background: var(--gold);
+  background: linear-gradient(135deg, var(--gold) 0%, var(--gold-dark) 100%);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  box-shadow: 0 10px 30px rgba(138, 104, 47, 0.30);
 }
 
 .button-dark:hover {
-  background: #503a1d;
+  background: linear-gradient(135deg, var(--gold-dark) 0%, #503a1d 100%);
+  border-color: rgba(255, 255, 255, 0.45);
+  box-shadow: 0 14px 40px rgba(138, 104, 47, 0.45);
+  transform: translateY(-3px);
+}
+
+/* Glass button variant for contact links */
+.button-glass {
+  color: var(--ink);
+  background: var(--glass-bg);
+  border: 1px solid var(--glass-border);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: var(--glass-shadow);
+}
+
+.button-glass:hover {
+  background: rgba(247, 243, 234, 0.85);
+  border-color: var(--gold);
+  color: var(--gold-dark);
+  transform: translateY(-3px);
+  box-shadow: 0 14px 40px rgba(201, 162, 39, 0.20);
 }
 
 .button span,
@@ -595,6 +658,56 @@
   letter-spacing: 0.15em;
 }
 
+/* Contact card section — beacons.ai style link cards below QR */
+.contact-card-section {
+  max-width: 930px;
+  margin: 70px auto 0;
+  text-align: center;
+}
+
+.contact-card-section h2 {
+  margin: 14px 0 30px;
+  color: var(--ink);
+  font: 400 clamp(38px, 4vw, 52px)/0.98 var(--serif);
+  letter-spacing: -0.055em;
+}
+
+.contact-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 14px;
+  margin-bottom: 34px;
+}
+
+.contact-card-grid .button-glass {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 16px 20px;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.contact-card-grid .button-glass:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 18px 45px rgba(201, 162, 39, 0.25);
+}
+
+.contact-details {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  line-height: 1.8;
+}
+
+.contact-details p {
+  margin: 6px 0;
+}
+
 .site-footer {
   min-height: 88px;
   display: flex;
@@ -689,35 +802,51 @@
   }
 
   .site-header {
-    height: 88px;
+    height: auto;
+    min-height: 88px;
+    padding: 12px 2%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     position: relative;
+    flex-wrap: wrap;
   }
 
   .brand-logo {
-    width: 96px;
-    height: 80px;
+    width: 88px;
+    height: auto;
+    margin-right: auto;
   }
 
   .header-note {
-    font-size: 0;
+    font-size: 10px;
+    position: static;
+    margin-left: auto;
+    white-space: nowrap;
   }
 
   .header-note .status-dot {
-    width: 7px;
-    height: 7px;
+    width: 5px;
+    height: 5px;
   }
 
   .main-nav {
-    position: absolute;
+    position: static;
     z-index: 5;
-    left: 0;
-    right: 0;
-    bottom: -42px;
-    height: 41px;
+    left: auto;
+    right: auto;
+    bottom: auto;
+    height: auto;
+    margin-top: 12px;
     justify-content: center;
     gap: clamp(23px, 8vw, 43px);
     padding: 0;
-    background: var(--paper);
+    background: transparent;
+    border-top: 1px solid var(--line);
+    padding-top: 12px;
+    order: 3;
+    width: 100%;
+    text-align: center;
   }
 
   .main-nav a {
@@ -733,7 +862,7 @@
   }
 
   .hero-copy {
-    padding: 0 2%;
+    padding: 0 1%;
   }
 
   .hero-copy h1 {
@@ -754,7 +883,7 @@
   }
 
   .reveal-card {
-    height: min(117vw, 490px);
+    height: min(150vw, 560px);
     max-height: none;
   }
 
@@ -852,6 +981,21 @@
     padding: 76px 2% 78px;
   }
 
+  .contact-card-section {
+    margin: 50px auto 0;
+  }
+
+  .contact-card-section h2 {
+    margin-top: 10px;
+    font-size: 46px;
+  }
+
+  .contact-card-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-bottom: 26px;
+  }
+
   .contact-intro h1 {
     margin: 24px 0 13px;
   }
@@ -885,6 +1029,48 @@
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* --------------------------------------------------------------
+   Hero background image — full width edge to edge, cards keep previous width
+   -------------------------------------------------------------- */
+.hero-section {
+  min-height: 640px;
+  padding: 49px 0 59px;
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 5.3%;
+  align-items: center;
+  position: relative;
+}
+
+@media (max-width: 900px) {
+  .hero-image {
+    min-height: 680px;
+  }
+
+  .hero-copy-card {
+    padding: 38px 40px 0;
+    max-width: none;
+    width: 100%;
+    border-radius: 10px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero-image {
+    min-height: 560px;
+  }
+
+  .hero-copy-card {
+    padding: 28px 16px 0;
+    border-radius: 8px;
+  }
+
+  .hero-copy-card h1::after {
+    bottom: -10px;
+    width: 30px;
   }
 }
 

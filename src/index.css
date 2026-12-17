@@ -2,23 +2,29 @@
 
 :root {
   font-family: 'DM Sans', 'Segoe UI', sans-serif;
-  color: #30291f;
-  background: #f8f5ed;
+  color: #2a1f15;
+  background: #f7f3ea;
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 
-  --paper: #f8f5ed;
-  --sand: #eee7d9;
-  --ink: #30291f;
-  --ink-soft: #564832;
-  --muted: #7a6d59;
-  --gold: #8a682f;
-  --gold-dark: #725321;
-  --line: #e5dccb;
+  --paper: #f7f3ea;
+  --sand: #e8ddc9;
+  --ink: #1f160c;
+  --ink-soft: #5c4a32;
+  --muted: #8a775f;
+  --gold: #c9a227;
+  --gold-dark: #8a682f;
+  --gold-glass: rgba(201, 162, 39, 0.16);
+  --line: #d9cbb2;
   --sans: 'DM Sans', 'Segoe UI', sans-serif;
   --serif: 'DM Serif Display', Georgia, serif;
+
+  /* Glassmorphism */
+  --glass-bg: rgba(247, 243, 234, 0.62);
+  --glass-border: rgba(201, 162, 39, 0.35);
+  --glass-shadow: 0 20px 50px rgba(31, 22, 12, 0.08);
 
   font-optical-sizing: auto;
   font-weight: 400;

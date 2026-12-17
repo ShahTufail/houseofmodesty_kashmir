@@ -18,24 +18,26 @@ function HomePage() {
 
   return (
     <main>
-      <section className="hero-section">
-        <div className="hero-copy">
-          <div className="eyebrow"><span className="eyebrow-line" /> A WINTER STORY IN THE MAKING</div>
-          <h1>
+      <section className="hero-section hero-image">
+        <div className="hero-bg-image" />
+        <div className="hero-bg-overlay" />
+        <div className="hero-copy hero-copy-card">
+          <div className="eyebrow hero-reveal-1"><span className="eyebrow-line" /> MODESTY NEVER GOES OUT OF STYLE</div>
+          <h1 className="hero-reveal-2">
             {isLaunched ? <>The winter<br /><em>abaya edit.</em></> : <>A little<br /><em>mystery.</em></>}
           </h1>
-          <p className="hero-description">
+          <p className="hero-description hero-reveal-3">
             {isLaunched
               ? 'Meet considered layers for cooler days, made to move with grace from morning light to evening plans.'
-              : 'Something thoughtfully made is on its way. A new season in modest dressing begins soon.'}
+              : `Something thoughtfully made is on its way. A new season in modest ${isLaunched ? 'dressing' : '******'} begins soon.`}
           </p>
-          <div className="hero-actions">
+          <div className="hero-actions hero-reveal-4">
             <Link className="button button-dark" to="/" state={{ scrollToCollection: true }}>
               {isLaunched ? 'Explore the collection' : 'The unveiling'} <span aria-hidden="true">↗</span>
             </Link>
             <span className="handwritten">made with intention</span>
           </div>
-          <div className="hero-footnote">
+          <div className="hero-footnote hero-reveal-5">
             <span>20 DEC · 12 PM IST</span>
             <span>{isLaunched ? 'NOW UNVEILED' : 'A DATE TO REMEMBER'}</span>
           </div>
@@ -62,11 +64,23 @@ function HomePage() {
           </p>
         </div>
         <div className="collection-strip">
-          <img
-            className="strip-image"
-            src={isLaunched ? '/winter-collection.svg' : '/winter-reveal-box.svg'}
-            alt={isLaunched ? 'The newly unveiled winter collection' : 'A wrapped keepsake waiting to be opened'}
-          />
+          {isLaunched ? (
+            <img
+              className="strip-image"
+              src="/tunic_premium.webp"
+              alt="Premium tunic"
+              loading="eager"
+              decoding="async"
+            />
+          ) : (
+            <img
+              className="strip-image"
+              src="/winter-reveal-box.svg"
+              alt="A closed keepsake box wrapped in ribbon"
+              loading="eager"
+              decoding="async"
+            />
+          )}
           <div className="strip-copy">
             <span className="strip-index">{isLaunched ? 'THE WINTER WARDROBE, CONSIDERED' : 'A WINTER WARDROBE, ON ITS WAY'}</span>
             <p>{isLaunched

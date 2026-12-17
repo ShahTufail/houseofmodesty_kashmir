@@ -5,8 +5,10 @@ function RevealCard({ isLaunched }) {
         <>
           <img
             className="reveal-image"
-            src="/winter-collection.svg"
-            alt="A deep olive abaya from the winter collection"
+            src="/hooded_abaya_premium.webp"
+            alt="Hooded premium abaya"
+            loading="eager"
+            decoding="async"
           />
           <div className="image-caption">
             <span>THE WINTER ABAYA EDIT</span>
@@ -20,6 +22,8 @@ function RevealCard({ isLaunched }) {
             className="reveal-box-image"
             src="/winter-reveal-box.svg"
             alt="A closed keepsake box wrapped in ribbon"
+            loading="eager"
+            decoding="async"
           />
           <div className="reveal-veil" aria-hidden="true" />
           <div className="image-caption">
@@ -34,7 +38,7 @@ function RevealCard({ isLaunched }) {
         </>
       )}
     </div>
-  )
+  );
 }
 
-export default RevealCard
+export default RevealCard;
